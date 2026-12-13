@@ -56,3 +56,15 @@ You can generate a shareable 6-character code using either:
 ### 7. Background Tray & Auto-Serve (`Settings` tab)
 - **Boot on Startup:** Starts Judas hidden in the Windows system tray when your PC turns on (double-click the tray icon to open, right-click to exit).
 - **Auto-Serve Requests:** Polls online community requests in the background and automatically shares a code if your Active Steam or saved Steam Login owns the game, up to your chosen **Daily cap**.
+
+---
+
+## Star History
+
+<a href="https://www.star-history.com/#charon-co/Judas&Date">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=charon-co/Judas&type=Date&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=charon-co/Judas&type=Date" />
+    <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=charon-co/Judas&type=Date" />
+  </picture>
+</a>
